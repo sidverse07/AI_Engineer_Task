@@ -1,0 +1,863 @@
+schemaVersion,recordType,entityName,employeeCount,source_name,source_url,collectedAt
+1.0,STARTUP,PwC,,StartupHub,https://www.startuphub.ai/startups/pwc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Intuit,,StartupHub,https://www.startuphub.ai/startups/intuit,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Forter,,StartupHub,https://www.startuphub.ai/startups/forter,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,UiPath,,StartupHub,https://www.startuphub.ai/startups/uipath,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,MediaTek,,StartupHub,https://www.startuphub.ai/startups/mediatek-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Founders Fund,,StartupHub,https://www.startuphub.ai/startups/founders-fund,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Orange,,StartupHub,https://www.startuphub.ai/startups/orange,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,WWT,,StartupHub,https://www.startuphub.ai/startups/wwt,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,New Relic,,StartupHub,https://www.startuphub.ai/startups/new-relic,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,OpenAI,,StartupHub,https://www.startuphub.ai/startups/openai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,DeepL,,StartupHub,https://www.startuphub.ai/startups/deepl,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Amazon,,StartupHub,https://www.startuphub.ai/startups/amazon,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Wiz,,StartupHub,https://www.startuphub.ai/startups/wiz,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Grafana Labs,,StartupHub,https://www.startuphub.ai/startups/grafana-labs-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Pliops,,StartupHub,https://www.startuphub.ai/startups/pliops,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Druva,,StartupHub,https://www.startuphub.ai/startups/druva-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SpaceX,,StartupHub,https://www.startuphub.ai/startups/spacex,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Anduril Industries,,StartupHub,https://www.startuphub.ai/startups/anduril,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,poolside,,StartupHub,https://www.startuphub.ai/startups/poolside,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Taranis,,StartupHub,https://www.startuphub.ai/startups/taranis,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Cursor,,StartupHub,https://www.startuphub.ai/startups/cursor-2,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Anthropic,,StartupHub,https://www.startuphub.ai/startups/anthropic,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Quantexa,,StartupHub,https://www.startuphub.ai/startups/quantexa,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Tractable,,StartupHub,https://www.startuphub.ai/startups/tractable,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,HUMAIN,,StartupHub,https://www.startuphub.ai/startups/humain,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Gong,,StartupHub,https://www.startuphub.ai/startups/gong-io,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,HCLTech,,StartupHub,https://www.startuphub.ai/startups/hcltech,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Render Services,,StartupHub,https://www.startuphub.ai/startups/render-services-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,NemoClaw,,StartupHub,https://www.startuphub.ai/startups/nemoclaw,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Google,,StartupHub,https://www.startuphub.ai/startups/google,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Multiverse Computing SL,,StartupHub,https://www.startuphub.ai/startups/multiverse-computing-sl,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Periodic Labs,,StartupHub,https://www.startuphub.ai/startups/periodic-labs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,General Intuition,,StartupHub,https://www.startuphub.ai/startups/general-intuition,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Flock Safety,,StartupHub,https://www.startuphub.ai/startups/flock-safety,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Surf AI,,StartupHub,https://www.startuphub.ai/startups/surf-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Bidalgo,,StartupHub,https://www.startuphub.ai/startups/bidalgo,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,CHEQ,,StartupHub,https://www.startuphub.ai/startups/cheq,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Braintrust Data,,StartupHub,https://www.startuphub.ai/startups/braintrust-data-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Lightricks,,StartupHub,https://www.startuphub.ai/startups/lightricks,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Grundium,,StartupHub,https://www.startuphub.ai/startups/grundium,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Starburst Data,,StartupHub,https://www.startuphub.ai/startups/starburst-data,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Codeium,,StartupHub,https://www.startuphub.ai/startups/codeium,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Osaurus,,StartupHub,https://www.startuphub.ai/startups/osaurus,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Grego AI,,StartupHub,https://www.startuphub.ai/startups/grego-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Leapwork,,StartupHub,https://www.startuphub.ai/startups/leapwork,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,You,,StartupHub,https://www.startuphub.ai/startups/you,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Pudu Robotics,,StartupHub,https://www.startuphub.ai/startups/pudu-robotics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,AcuityMD,,StartupHub,https://www.startuphub.ai/startups/acuitymd,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Polaris Medical,,StartupHub,https://www.startuphub.ai/startups/polaris-medical,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Arena,,StartupHub,https://www.startuphub.ai/startups/arena,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Verbit,,StartupHub,https://www.startuphub.ai/startups/verbit,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,WekaIO,,StartupHub,https://www.startuphub.ai/startups/wekaio,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Zscaler,,StartupHub,https://www.startuphub.ai/startups/zscaler,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Axelspace,,StartupHub,https://www.startuphub.ai/startups/axelspace,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,HoneyBook,,StartupHub,https://www.startuphub.ai/startups/honeybook,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Scale AI,,StartupHub,https://www.startuphub.ai/startups/scale-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Advanced Machine Intelligence (AMI Labs),,StartupHub,https://www.startuphub.ai/startups/advanced-machine-intelligence,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Crunchbase,,StartupHub,https://www.startuphub.ai/startups/crunchbase,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Amazon.com,,StartupHub,https://www.startuphub.ai/startups/amazoncom-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,ENTER,,StartupHub,https://www.startuphub.ai/startups/enter,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Qdrant,,StartupHub,https://www.startuphub.ai/startups/qdrant,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Picsart,,StartupHub,https://www.startuphub.ai/startups/picsart,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Monte Carlo,,StartupHub,https://www.startuphub.ai/startups/monte-carlo,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,ThoughtSpot,,StartupHub,https://www.startuphub.ai/startups/thoughtspot,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Coefficient Bio,,StartupHub,https://www.startuphub.ai/startups/coefficient-bio,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Ubuntu,,StartupHub,https://www.startuphub.ai/startups/ubuntu,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Motional,,StartupHub,https://www.startuphub.ai/startups/motional,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,MongoDB,,StartupHub,https://www.startuphub.ai/startups/mongodb,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Pinecone Systems,,StartupHub,https://www.startuphub.ai/startups/hypercube,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,BigPanda.io,,StartupHub,https://www.startuphub.ai/startups/bigpanda-io,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Agile Robots,,StartupHub,https://www.startuphub.ai/startups/agile-robots,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Rhoda AI,,StartupHub,https://www.startuphub.ai/startups/rhoda-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Gecko Robotics,,StartupHub,https://www.startuphub.ai/startups/gecko-robotics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Runway,,StartupHub,https://www.startuphub.ai/startups/runway,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Aleph Alpha,,StartupHub,https://www.startuphub.ai/startups/aleph-alpha,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Glean,,StartupHub,https://www.startuphub.ai/startups/glean,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Wayve,,StartupHub,https://www.startuphub.ai/startups/wayve,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Owkin,,StartupHub,https://www.startuphub.ai/startups/owkin,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Sysdig,,StartupHub,https://www.startuphub.ai/startups/sysdig,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Omilia,,StartupHub,https://www.startuphub.ai/startups/omilia,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Cambridge Mobile Telematics,,StartupHub,https://www.startuphub.ai/startups/cambridge-mobile-telematics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Cradle,,StartupHub,https://www.startuphub.ai/startups/cradle,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Hailo,,StartupHub,https://www.startuphub.ai/startups/hailo,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,PixVerse,,StartupHub,https://www.startuphub.ai/startups/pixverse,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Pinecone,,StartupHub,https://www.startuphub.ai/startups/pinecone,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Spectro Cloud,,StartupHub,https://www.startuphub.ai/startups/spectro-cloud,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,XBOW,,StartupHub,https://www.startuphub.ai/startups/xbow,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Glance,,StartupHub,https://www.startuphub.ai/startups/glance,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,IRONSCALES,,StartupHub,https://www.startuphub.ai/startups/ironscales,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Mind Robotics,,StartupHub,https://www.startuphub.ai/startups/mind-robotics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Robot Era,,StartupHub,https://www.startuphub.ai/startups/robot-era,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Waymo,,StartupHub,https://www.startuphub.ai/startups/waymo,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Physical Intelligence,,StartupHub,https://www.startuphub.ai/startups/physical-intelligence,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Corgi Insurance,,StartupHub,https://www.startuphub.ai/startups/corgi-insurance,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,PagerDuty,,StartupHub,https://www.startuphub.ai/startups/pagerduty,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Atomwise,,StartupHub,https://www.startuphub.ai/startups/atomwise,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Liquid AI,,StartupHub,https://www.startuphub.ai/startups/liquid-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Cursor (Anysphere),,StartupHub,https://www.startuphub.ai/startups/cursor,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Multiverse,,StartupHub,https://www.startuphub.ai/startups/multiverse,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Riskified,,StartupHub,https://www.startuphub.ai/startups/riskified,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Decagon AI,,StartupHub,https://www.startuphub.ai/startups/decagon-ai-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Augury,,StartupHub,https://www.startuphub.ai/startups/augury,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Optibus,,StartupHub,https://www.startuphub.ai/startups/optibus,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,LogicGate Risk Cloud,,StartupHub,https://www.startuphub.ai/startups/logicgate-risk-cloud,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Reliance Industries,,StartupHub,https://www.startuphub.ai/startups/reliance-industries,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Securonix,,StartupHub,https://www.startuphub.ai/startups/securonix,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Starburst,,StartupHub,https://www.startuphub.ai/startups/starburst,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Edgeverve Smart,,StartupHub,https://www.startuphub.ai/startups/edgeverve-smart,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Zenskar,,StartupHub,https://www.startuphub.ai/startups/zenskar,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Ortto,,StartupHub,https://www.startuphub.ai/startups/ortto,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Pecan,,StartupHub,https://www.startuphub.ai/startups/pecan,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,MiniMax,,StartupHub,https://www.startuphub.ai/startups/minimax,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Nutanix,,StartupHub,https://www.startuphub.ai/startups/nutanix-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SupPlant,,StartupHub,https://www.startuphub.ai/startups/suplant,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Solo.io,,StartupHub,https://www.startuphub.ai/startups/soloio,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Ode with Anthropic,,StartupHub,https://www.startuphub.ai/startups/ode-with-anthropic,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Starling Bank,,StartupHub,https://www.startuphub.ai/startups/starling-bank,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,JetBrains,,StartupHub,https://www.startuphub.ai/startups/jetbrains,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Ominimo,,StartupHub,https://www.startuphub.ai/startups/ominimo,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Freshservice,,StartupHub,https://www.startuphub.ai/startups/freshservice,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,XCENA,,StartupHub,https://www.startuphub.ai/startups/xcena,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Toyota Research Institute,,StartupHub,https://www.startuphub.ai/startups/toyota-research-institute,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Loom.ai,,StartupHub,https://www.startuphub.ai/startups/loom-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Seedcamp,,StartupHub,https://www.startuphub.ai/startups/seedcamp,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Accelerant Holdings,,StartupHub,https://www.startuphub.ai/startups/accelerant,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Decagon,,StartupHub,https://www.startuphub.ai/startups/decagon,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Poppy,,StartupHub,https://www.startuphub.ai/startups/poppy,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Aikido Security,,StartupHub,https://www.startuphub.ai/startups/aikido-security,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Amplify Partners,,StartupHub,https://www.startuphub.ai/startups/amplify-partners,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Reco,,StartupHub,https://www.startuphub.ai/startups/reco-labs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Huawei,,StartupHub,https://www.startuphub.ai/startups/huawei,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Forethought,,StartupHub,https://www.startuphub.ai/startups/forethought,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,ShipIn Systems,,StartupHub,https://www.startuphub.ai/startups/shipin-systems,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Nx,,StartupHub,https://www.startuphub.ai/startups/nx,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Hazy,,StartupHub,https://www.startuphub.ai/startups/hazy,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SandboxAQ,,StartupHub,https://www.startuphub.ai/startups/sandboxaq,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Prometheus,,StartupHub,https://www.startuphub.ai/startups/prometheus,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Niobium Microsystems,,StartupHub,https://www.startuphub.ai/startups/niobium-microsystems,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Gupy,,StartupHub,https://www.startuphub.ai/startups/gupy,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Armadin,,StartupHub,https://www.startuphub.ai/startups/armadin,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Modo Energy,,StartupHub,https://www.startuphub.ai/startups/modo-energy,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Oumi PBC,,StartupHub,https://www.startuphub.ai/startups/oumi-pbc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Habana Labs,,StartupHub,https://www.startuphub.ai/startups/habana-labs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Skild AI,,StartupHub,https://www.startuphub.ai/startups/skild-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Behavox,,StartupHub,https://www.startuphub.ai/startups/behavox,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,AIC,,StartupHub,https://www.startuphub.ai/startups/aic,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Parasail,,StartupHub,https://www.startuphub.ai/startups/parasail,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Read AI,,StartupHub,https://www.startuphub.ai/startups/read-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Greater Good Health,,StartupHub,https://www.startuphub.ai/startups/greater-good-health,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,ScaleOps,,StartupHub,https://www.startuphub.ai/startups/scaleops-labs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,DuploCloud,,StartupHub,https://www.startuphub.ai/startups/duplocloud,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Nodes & Links,,StartupHub,https://www.startuphub.ai/startups/nodes-links,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Monaco,,StartupHub,https://www.startuphub.ai/startups/monaco,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Multitude Insights,,StartupHub,https://www.startuphub.ai/startups/multitude-insights,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Epic Microsystems,,StartupHub,https://www.startuphub.ai/startups/epic-microsystems,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Vicarious,,StartupHub,https://www.startuphub.ai/startups/vicarious,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,4D Path,,StartupHub,https://www.startuphub.ai/startups/4d-path,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Honeycomb Insurance,,StartupHub,https://www.startuphub.ai/startups/honeycomb,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Poke,,StartupHub,https://www.startuphub.ai/startups/poke,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,9fin,,StartupHub,https://www.startuphub.ai/startups/9fin,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Basis,,StartupHub,https://www.startuphub.ai/startups/basis,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,TraqCheck,,StartupHub,https://www.startuphub.ai/startups/traqcheck,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Immedis,,StartupHub,https://www.startuphub.ai/startups/immedis,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,GrowthLoop,,StartupHub,https://www.startuphub.ai/startups/growthloop,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Atom Computing,,StartupHub,https://www.startuphub.ai/startups/atom-computing,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Swarm Aero,,StartupHub,https://www.startuphub.ai/startups/swarm-aero,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Point2 Technology,,StartupHub,https://www.startuphub.ai/startups/point2-technology,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Waiv,,StartupHub,https://www.startuphub.ai/startups/waiv,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,C2i Semiconductors,,StartupHub,https://www.startuphub.ai/startups/c2i-semiconductors,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,G2 Risk Solutions,,StartupHub,https://www.startuphub.ai/startups/evercompliant,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Wealth.com,,StartupHub,https://www.startuphub.ai/startups/wealthcom,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,CoChat,,StartupHub,https://www.startuphub.ai/startups/cochat,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,OneTrust,,StartupHub,https://www.startuphub.ai/startups/onetrust,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Rebel Audio,,StartupHub,https://www.startuphub.ai/startups/rebel-audio,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,GrowthSpace,,StartupHub,https://www.startuphub.ai/startups/growthspace,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Exodigo,,StartupHub,https://www.startuphub.ai/startups/exodigo,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Skello,,StartupHub,https://www.startuphub.ai/startups/skello,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Nous Research,,StartupHub,https://www.startuphub.ai/startups/nous-research,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,NoTraffic,,StartupHub,https://www.startuphub.ai/startups/notraffic,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,InnoWave,,StartupHub,https://www.startuphub.ai/startups/innowave,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Waydev,,StartupHub,https://www.startuphub.ai/startups/waydev,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Netguru,,StartupHub,https://www.startuphub.ai/startups/netguru,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,QuickLizard,,StartupHub,https://www.startuphub.ai/startups/quicklizard,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Agentforce,,StartupHub,https://www.startuphub.ai/startups/agentforce,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Valerie Health,,StartupHub,https://www.startuphub.ai/startups/valerie-health,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,WonderStudios,,StartupHub,https://www.startuphub.ai/startups/wonderstudios,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Coastal Measures,,StartupHub,https://www.startuphub.ai/startups/coastal-measures,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Certinia,,StartupHub,https://www.startuphub.ai/startups/certinia,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Buildots,,StartupHub,https://www.startuphub.ai/startups/buildots,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Phenom,,StartupHub,https://www.startuphub.ai/startups/phenom,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Third Way Health,,StartupHub,https://www.startuphub.ai/startups/third-way-health,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Fundamental,,StartupHub,https://www.startuphub.ai/startups/fundamental-tech,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Leibniz Supercomputing Centre,,StartupHub,https://www.startuphub.ai/startups/leibniz-supercomputing-centre,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,NanoCo,,StartupHub,https://www.startuphub.ai/startups/nanoco,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,BackOps,,StartupHub,https://www.startuphub.ai/startups/backops,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Intelligent Legal Solutions,,StartupHub,https://www.startuphub.ai/startups/intelligent-legal-solutions,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Five9,,StartupHub,https://www.startuphub.ai/startups/five9,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Highspot,,StartupHub,https://www.startuphub.ai/startups/highspot,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Comet ML,,StartupHub,https://www.startuphub.ai/startups/cometml,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Ingonyama,,StartupHub,https://www.startuphub.ai/startups/ingonyama,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Zapata Quantum,,StartupHub,https://www.startuphub.ai/startups/zapata-quantum,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Viktor,,StartupHub,https://www.startuphub.ai/startups/viktor,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Chef Robotics,,StartupHub,https://www.startuphub.ai/startups/chef-robotics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Creatio,,StartupHub,https://www.startuphub.ai/startups/creatio,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Hljgxileti,,StartupHub,https://www.startuphub.ai/startups/hljgxileti,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Opaque Systems,,StartupHub,https://www.startuphub.ai/startups/opaque-systems-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,uizard,,StartupHub,https://www.startuphub.ai/startups/uizard,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Opic nl,,StartupHub,https://www.startuphub.ai/startups/opic-nl,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Clawdbot,,StartupHub,https://www.startuphub.ai/startups/clawdbot,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,NationGraph,,StartupHub,https://www.startuphub.ai/startups/nationgraph,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Tabs,,StartupHub,https://www.startuphub.ai/startups/tabs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Normal Computing,,StartupHub,https://www.startuphub.ai/startups/normal-computing,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Adallom,,StartupHub,https://www.startuphub.ai/startups/adallom,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Andercore,,StartupHub,https://www.startuphub.ai/startups/andercore,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Efficient Computer,,StartupHub,https://www.startuphub.ai/startups/efficient-computer,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,DataDome,,StartupHub,https://www.startuphub.ai/startups/datadome,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,RadixArk,,StartupHub,https://www.startuphub.ai/startups/radixark,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Ideally,,StartupHub,https://www.startuphub.ai/startups/ideally,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Allen Institute for AI,,StartupHub,https://www.startuphub.ai/startups/allen-institute-for-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Pure Data Centres Group,,StartupHub,https://www.startuphub.ai/startups/pure-data-centres-group,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Techcyte,,StartupHub,https://www.startuphub.ai/startups/techcyte,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Vannevar Labs,,StartupHub,https://www.startuphub.ai/startups/vannevar-labs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Oversee,,StartupHub,https://www.startuphub.ai/startups/fairfly,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Neato,,StartupHub,https://www.startuphub.ai/startups/neato,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Qwak,,StartupHub,https://www.startuphub.ai/startups/qwak,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Cirrascale Cloud Services,,StartupHub,https://www.startuphub.ai/startups/cirrascale-cloud-services,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Synera,,StartupHub,https://www.startuphub.ai/startups/synera,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Neural Magic,,StartupHub,https://www.startuphub.ai/startups/neural-magic,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Cove,,StartupHub,https://www.startuphub.ai/startups/cove,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,TaxDown,,StartupHub,https://www.startuphub.ai/startups/taxdown,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Ripjar,,StartupHub,https://www.startuphub.ai/startups/ripjar,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Auto-Gen,,StartupHub,https://www.startuphub.ai/startups/auto-gen,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Ampere,,StartupHub,https://www.startuphub.ai/startups/ampere,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Riffle Resilience,,StartupHub,https://www.startuphub.ai/startups/riffle-resilience,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Axoft,,StartupHub,https://www.startuphub.ai/startups/axoft,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Justt,,StartupHub,https://www.startuphub.ai/startups/acrocharge,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,MindImmune,,StartupHub,https://www.startuphub.ai/startups/mindimmune,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,UVeye,,StartupHub,https://www.startuphub.ai/startups/uveye,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Auvik,,StartupHub,https://www.startuphub.ai/startups/auvik,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,gaiia,,StartupHub,https://www.startuphub.ai/startups/gaiia,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Kohort,,StartupHub,https://www.startuphub.ai/startups/kohort,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,JuliaHub,,StartupHub,https://www.startuphub.ai/startups/juliahub,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,ParcelBio,,StartupHub,https://www.startuphub.ai/startups/parcelbio,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Connect the Dots,,StartupHub,https://www.startuphub.ai/startups/connect-the-dots,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,FossID,,StartupHub,https://www.startuphub.ai/startups/fossid,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Data Science Group,,StartupHub,https://www.startuphub.ai/startups/data-science-group,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Algorithmiq,,StartupHub,https://www.startuphub.ai/startups/algorithmiq,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,NinjaOne,,StartupHub,https://www.startuphub.ai/startups/ninjaone,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Genoox,,StartupHub,https://www.startuphub.ai/startups/genoox,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Robust Intelligence,,StartupHub,https://www.startuphub.ai/startups/robust-intelligence,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Cognichip,,StartupHub,https://www.startuphub.ai/startups/cognichip,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,MicroAGI,,StartupHub,https://www.startuphub.ai/startups/microagi,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Tonkean,,StartupHub,https://www.startuphub.ai/startups/tonkean,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Gitar,,StartupHub,https://www.startuphub.ai/startups/gitar,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,RelationalAI,,StartupHub,https://www.startuphub.ai/startups/relationalai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Zebra Medical Vision,,StartupHub,https://www.startuphub.ai/startups/zebra-medical-vision,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Impetus Technologies,,StartupHub,https://www.startuphub.ai/startups/impetus-technologies,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,GridBeyond,,StartupHub,https://www.startuphub.ai/startups/grid-beyond,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,FeedVisor,,StartupHub,https://www.startuphub.ai/startups/feedvisor,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Personetics,,StartupHub,https://www.startuphub.ai/startups/personetics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,C3 AI,,StartupHub,https://www.startuphub.ai/startups/c3-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Teramind,,StartupHub,https://www.startuphub.ai/startups/teramind,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Sereact,,StartupHub,https://www.startuphub.ai/startups/sereact,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Dot Compliance,,StartupHub,https://www.startuphub.ai/startups/dot-compliance,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Menlo Security,,StartupHub,https://www.startuphub.ai/startups/menlo-security,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Chroma,,StartupHub,https://www.startuphub.ai/startups/chroma,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Scout AI,,StartupHub,https://www.startuphub.ai/startups/scout-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Anodot,,StartupHub,https://www.startuphub.ai/startups/anodot,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,BluePath Finance,,StartupHub,https://www.startuphub.ai/startups/bluepath-finance,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,IBM,,StartupHub,https://www.startuphub.ai/startups/ibm,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Tricentis,,StartupHub,https://www.startuphub.ai/startups/tricentis,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Solaris,,StartupHub,https://www.startuphub.ai/startups/solaris,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Cylake,,StartupHub,https://www.startuphub.ai/startups/cylake,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SPREAD AI,,StartupHub,https://www.startuphub.ai/startups/spread-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Outbrain,,StartupHub,https://www.startuphub.ai/startups/outbrain,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Obsidian Security,,StartupHub,https://www.startuphub.ai/startups/obsidian-security,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Wirestock,,StartupHub,https://www.startuphub.ai/startups/wirestock,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Run:AI,,StartupHub,https://www.startuphub.ai/startups/run-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Phytech,,StartupHub,https://www.startuphub.ai/startups/phytech,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Pyramid Analytics,,StartupHub,https://www.startuphub.ai/startups/pyramid-analytics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Pony.ai,,StartupHub,https://www.startuphub.ai/startups/ponyai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,1X Technologies,,StartupHub,https://www.startuphub.ai/startups/1x-technologies,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Lazarus AI,,StartupHub,https://www.startuphub.ai/startups/lazarus-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Simile,,StartupHub,https://www.startuphub.ai/startups/simile-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Veego Software,,StartupHub,https://www.startuphub.ai/startups/veego,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Fracttal,,StartupHub,https://www.startuphub.ai/startups/fracttal,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Fair Isaac Corporation (FICO),,StartupHub,https://www.startuphub.ai/startups/fair-isaac,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SPRIND,,StartupHub,https://www.startuphub.ai/startups/sprind,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,CB4,,StartupHub,https://www.startuphub.ai/startups/cb4,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Freeform,,StartupHub,https://www.startuphub.ai/startups/freeform,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Gradial,,StartupHub,https://www.startuphub.ai/startups/gradial,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Datarails,,StartupHub,https://www.startuphub.ai/startups/datarails,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,ARIA,,StartupHub,https://www.startuphub.ai/startups/aria,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Nyobolt,,StartupHub,https://www.startuphub.ai/startups/nyobolt,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Tekst,,StartupHub,https://www.startuphub.ai/startups/tekst,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Activate,,StartupHub,https://www.startuphub.ai/startups/activate,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Dataiku,,StartupHub,https://www.startuphub.ai/startups/dataiku,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Qlik,,StartupHub,https://www.startuphub.ai/startups/qlik,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Subquadratic,,StartupHub,https://www.startuphub.ai/startups/subquadratic,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Hyperion Robotics,,StartupHub,https://www.startuphub.ai/startups/hyperion-robotics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Applause,,StartupHub,https://www.startuphub.ai/startups/applause,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,ZeroEyes,,StartupHub,https://www.startuphub.ai/startups/zeroeyes,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Giskard,,StartupHub,https://www.startuphub.ai/startups/giskard,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,EnsoData,,StartupHub,https://www.startuphub.ai/startups/ensodata,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Eridu,,StartupHub,https://www.startuphub.ai/startups/eridu,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,VulnCheck,,StartupHub,https://www.startuphub.ai/startups/vulncheck-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Momenta,,StartupHub,https://www.startuphub.ai/startups/momenta,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,ScaleFlux,,StartupHub,https://www.startuphub.ai/startups/scaleflux,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Blumira,,StartupHub,https://www.startuphub.ai/startups/blumira,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Lovelace AI,,StartupHub,https://www.startuphub.ai/startups/lovelace-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Netomi,,StartupHub,https://www.startuphub.ai/startups/netomi,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Generalist AI,,StartupHub,https://www.startuphub.ai/startups/generalist-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Fish Audio,,StartupHub,https://www.startuphub.ai/startups/fish-audio,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Kling AI,,StartupHub,https://www.startuphub.ai/startups/kling,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Aporia,,StartupHub,https://www.startuphub.ai/startups/aporia,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Leadspace,,StartupHub,https://www.startuphub.ai/startups/leadspace,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Emarsys,,StartupHub,https://www.startuphub.ai/startups/emarsys,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,BusinessNext,,StartupHub,https://www.startuphub.ai/startups/businessnext,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Opti,,StartupHub,https://www.startuphub.ai/startups/opti-io,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Lila Sciences,,StartupHub,https://www.startuphub.ai/startups/lila-sciences,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Freenome,,StartupHub,https://www.startuphub.ai/startups/freenome,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Collov Labs,,StartupHub,https://www.startuphub.ai/startups/collov-labs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Fin AI,,StartupHub,https://www.startuphub.ai/startups/fin-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,STOREE,,StartupHub,https://www.startuphub.ai/startups/mystor-e,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Photoneo,,StartupHub,https://www.startuphub.ai/startups/photoneo,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SkyfireAI,,StartupHub,https://www.startuphub.ai/startups/skyfireai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Noma Security,,StartupHub,https://www.startuphub.ai/startups/noma-security,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Bedrock Robotics,,StartupHub,https://www.startuphub.ai/startups/bedrock-robotics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,WordPress.com,,StartupHub,https://www.startuphub.ai/startups/wordpresscom,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Intrinsic,,StartupHub,https://www.startuphub.ai/startups/intrinsic,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Bliq,,StartupHub,https://www.startuphub.ai/startups/bliq,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Flighty,,StartupHub,https://www.startuphub.ai/startups/flighty,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Amigo AI,,StartupHub,https://www.startuphub.ai/startups/amigo-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Vitestro,,StartupHub,https://www.startuphub.ai/startups/vitestro,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Deepchecks,,StartupHub,https://www.startuphub.ai/startups/deepchecks,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Waabi Innovation,,StartupHub,https://www.startuphub.ai/startups/waabi-innovation-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Lookout,,StartupHub,https://www.startuphub.ai/startups/lookout,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Gretel AI,,StartupHub,https://www.startuphub.ai/startups/gretel-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Uma,,StartupHub,https://www.startuphub.ai/startups/uma,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,"Epitel, Inc.",,StartupHub,https://www.startuphub.ai/startups/epitel,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,American Growth Insurance,,StartupHub,https://www.startuphub.ai/startups/agi-holdings,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Xaira Therapeutics,,StartupHub,https://www.startuphub.ai/startups/xaira-therapeutics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Genesis AI,,StartupHub,https://www.startuphub.ai/startups/genesis-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Agility Robotics,,StartupHub,https://www.startuphub.ai/startups/agility-robotics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Irregular,,StartupHub,https://www.startuphub.ai/startups/frontier-security,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Hapax,,StartupHub,https://www.startuphub.ai/startups/hapax,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Flexiv Robotics,,StartupHub,https://www.startuphub.ai/startups/flexiv-robotics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,NeuBird AI,,StartupHub,https://www.startuphub.ai/startups/neubird-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Qumulo,,StartupHub,https://www.startuphub.ai/startups/qumulo,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,CData Software,,StartupHub,https://www.startuphub.ai/startups/cdata,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Seldon,,StartupHub,https://www.startuphub.ai/startups/seldon,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Profluent Bio,,StartupHub,https://www.startuphub.ai/startups/profluent-bio,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,TidalSense,,StartupHub,https://www.startuphub.ai/startups/tidalsense,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,ZenBusiness,,StartupHub,https://www.startuphub.ai/startups/zenbusiness,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Fainite,,StartupHub,https://www.startuphub.ai/startups/fainite,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Axiom Quant,,StartupHub,https://www.startuphub.ai/startups/axiom-quant,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Luffy AI,,StartupHub,https://www.startuphub.ai/startups/luffy-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Mach Industries,,StartupHub,https://www.startuphub.ai/startups/linkedin,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Face.com,,StartupHub,https://www.startuphub.ai/startups/face-com,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Harmonic,,StartupHub,https://www.startuphub.ai/startups/harmonic,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,InterDigital,,StartupHub,https://www.startuphub.ai/startups/interdigital,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Braintrust,,StartupHub,https://www.startuphub.ai/startups/braintrust,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Levity,,StartupHub,https://www.startuphub.ai/startups/levity,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Intsite,,StartupHub,https://www.startuphub.ai/startups/intsite,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Panzura,,StartupHub,https://www.startuphub.ai/startups/panzura,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Lumana,,StartupHub,https://www.startuphub.ai/startups/lumix-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Cortica,,StartupHub,https://www.startuphub.ai/startups/cortica,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,IvySys Technologies,,StartupHub,https://www.startuphub.ai/startups/ivysys-technologies,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Opkey,,StartupHub,https://www.startuphub.ai/startups/opkey,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Semble AI,,StartupHub,https://www.startuphub.ai/startups/semble-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Cadence Design Systems,,StartupHub,https://www.startuphub.ai/startups/cadence-design-systems-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Adam,,StartupHub,https://www.startuphub.ai/startups/adam,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Gaia,,StartupHub,https://www.startuphub.ai/startups/gaia,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Cogent Security,,StartupHub,https://www.startuphub.ai/startups/cogent-security-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Walden Robotics,,StartupHub,https://www.startuphub.ai/startups/walden-robotics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Brox,,StartupHub,https://www.startuphub.ai/startups/brox,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Virtue AI,,StartupHub,https://www.startuphub.ai/startups/virtue-ai-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,ValueBase,,StartupHub,https://www.startuphub.ai/startups/valuebase,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,CameraMatics,,StartupHub,https://www.startuphub.ai/startups/cameramatics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Lio,,StartupHub,https://www.startuphub.ai/startups/lio,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SignalPET,,StartupHub,https://www.startuphub.ai/startups/signalpet,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Zencoder,,StartupHub,https://www.startuphub.ai/startups/zencoder,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Boost Security,,StartupHub,https://www.startuphub.ai/startups/boost-security,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Harper,,StartupHub,https://www.startuphub.ai/startups/harper,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Flagright,,StartupHub,https://www.startuphub.ai/startups/flagright,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Human Archive,,StartupHub,https://www.startuphub.ai/startups/human-archive,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Commencis,,StartupHub,https://www.startuphub.ai/startups/commencis,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,River AI,,StartupHub,https://www.startuphub.ai/startups/river-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,JupiterOne,,StartupHub,https://www.startuphub.ai/startups/jupiterone,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,ThinkLabs AI,,StartupHub,https://www.startuphub.ai/startups/thinklabs-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Riverbed Technology,,StartupHub,https://www.startuphub.ai/startups/riverbed-technology,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Haun Ventures,,StartupHub,https://www.startuphub.ai/startups/haun-ventures,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,May Mobility,,StartupHub,https://www.startuphub.ai/startups/may-mobility,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Pangea Biomed,,StartupHub,https://www.startuphub.ai/startups/pangea-therapeutics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Steno Agency,,StartupHub,https://www.startuphub.ai/startups/steno-agency,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Abstract Security,,StartupHub,https://www.startuphub.ai/startups/abstract-security-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Memories.ai,,StartupHub,https://www.startuphub.ai/startups/memoriesai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Fleek,,StartupHub,https://www.startuphub.ai/startups/fleek,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Chai Discovery,,StartupHub,https://www.startuphub.ai/startups/chai-discovery,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Fairgen,,StartupHub,https://www.startuphub.ai/startups/fairgen,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Xscape Photonics,,StartupHub,https://www.startuphub.ai/startups/xscape-photonics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Constru,,StartupHub,https://www.startuphub.ai/startups/constru,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Mews,,StartupHub,https://www.startuphub.ai/startups/mews,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Zhipu AI,,StartupHub,https://www.startuphub.ai/startups/zhipu-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Mesh Optical Technologies,,StartupHub,https://www.startuphub.ai/startups/mesh-optical-technologies,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Temporal Technologies,,StartupHub,https://www.startuphub.ai/startups/temporal-technologies-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Earendil Labs,,StartupHub,https://www.startuphub.ai/startups/earendil,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Causaly,,StartupHub,https://www.startuphub.ai/startups/causaly,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Taalas,,StartupHub,https://www.startuphub.ai/startups/taalas-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,LearnVector Inc.,,StartupHub,https://www.startuphub.ai/startups/learnvector,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Atomic Invest,,StartupHub,https://www.startuphub.ai/startups/atomic-invest,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Guild,,StartupHub,https://www.startuphub.ai/startups/guild,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Innovorder,,StartupHub,https://www.startuphub.ai/startups/innovorder,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Sunday,,StartupHub,https://www.startuphub.ai/startups/sunday,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Quotient AI,,StartupHub,https://www.startuphub.ai/startups/quotient-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Hyperspace,,StartupHub,https://www.startuphub.ai/startups/hyperspace,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,LG AI Research,,StartupHub,https://www.startuphub.ai/startups/lg-ai-research,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Deccan AI,,StartupHub,https://www.startuphub.ai/startups/deccan-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Edgify,,StartupHub,https://www.startuphub.ai/startups/edgify,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Blockbrain,,StartupHub,https://www.startuphub.ai/startups/blockbrain,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Sweetch,,StartupHub,https://www.startuphub.ai/startups/sweetch,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Edra,,StartupHub,https://www.startuphub.ai/startups/edra,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Seneca,,StartupHub,https://www.startuphub.ai/startups/seneca,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Arc Institute,,StartupHub,https://www.startuphub.ai/startups/arc-institute,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Turbopuffer,,StartupHub,https://www.startuphub.ai/startups/turbopuffer,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Akave,,StartupHub,https://www.startuphub.ai/startups/akave,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,GitGuardian,,StartupHub,https://www.startuphub.ai/startups/gitguardian,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Figure,,StartupHub,https://www.startuphub.ai/startups/figure,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Exa Labs,,StartupHub,https://www.startuphub.ai/startups/exa-labs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Tillion,,StartupHub,https://www.startuphub.ai/startups/tillion,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Excelero,,StartupHub,https://www.startuphub.ai/startups/excelero,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SOSV,,StartupHub,https://www.startuphub.ai/startups/sosv,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Capital One Software,,StartupHub,https://www.startuphub.ai/startups/capital-one-software,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,POLYN Technology,,StartupHub,https://www.startuphub.ai/startups/polyn-technology,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Atoms,,StartupHub,https://www.startuphub.ai/startups/atoms,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Nexthop AI,,StartupHub,https://www.startuphub.ai/startups/nexthop-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SageSure,,StartupHub,https://www.startuphub.ai/startups/sagesure,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SheBuilds,,StartupHub,https://www.startuphub.ai/startups/shebuilds,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Colabo,,StartupHub,https://www.startuphub.ai/startups/colabo,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,WideField Security,,StartupHub,https://www.startuphub.ai/startups/widefield-security,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Clinch,,StartupHub,https://www.startuphub.ai/startups/clinch,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,NexGen Cloud,,StartupHub,https://www.startuphub.ai/startups/nexgen-cloud,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Orbital Industries,,StartupHub,https://www.startuphub.ai/startups/orbital-industries,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Resolight.ai,,StartupHub,https://www.startuphub.ai/startups/resolightai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Voiceitt,,StartupHub,https://www.startuphub.ai/startups/voiceitt,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Causal Labs,,StartupHub,https://www.startuphub.ai/startups/getcausal-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Escape,,StartupHub,https://www.startuphub.ai/startups/escape,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Astreya,,StartupHub,https://www.startuphub.ai/startups/astreya,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Inflection AI,,StartupHub,https://www.startuphub.ai/startups/inflection-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Frore Systems,,StartupHub,https://www.startuphub.ai/startups/frore,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Founders Factory,,StartupHub,https://www.startuphub.ai/startups/founders-factory,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,General Analysis,,StartupHub,https://www.startuphub.ai/startups/general-analysis,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,PandoLogic,,StartupHub,https://www.startuphub.ai/startups/pandologic,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Arkose Labs,,StartupHub,https://www.startuphub.ai/startups/arkose-labs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Von,,StartupHub,https://www.startuphub.ai/startups/von,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,NowSecure,,StartupHub,https://www.startuphub.ai/startups/nowsecure,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Bedrock Labs,,StartupHub,https://www.startuphub.ai/startups/bedrock-labs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Smartness,,StartupHub,https://www.startuphub.ai/startups/smartness,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Meaning,,StartupHub,https://www.startuphub.ai/startups/meaning,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,QCraft,,StartupHub,https://www.startuphub.ai/startups/qcraft,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Shepherd,,StartupHub,https://www.startuphub.ai/startups/shepherd,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Tachyum,,StartupHub,https://www.startuphub.ai/startups/tachyum,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Doctronic,,StartupHub,https://www.startuphub.ai/startups/doctronic,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Iridius,,StartupHub,https://www.startuphub.ai/startups/iridius,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,ExoAnalytic Solutions,,StartupHub,https://www.startuphub.ai/startups/exoanalytic-solutions,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Multyx,,StartupHub,https://www.startuphub.ai/startups/multyx,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Twin Health,,StartupHub,https://www.startuphub.ai/startups/twin-health,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,ROI-AI,,StartupHub,https://www.startuphub.ai/startups/roi-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,WhiteBridge AI,,StartupHub,https://www.startuphub.ai/startups/whitebridge-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Second Nature AI,,StartupHub,https://www.startuphub.ai/startups/second-nature-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,TensorLeap,,StartupHub,https://www.startuphub.ai/startups/tensorleap,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Tenex,,StartupHub,https://www.startuphub.ai/startups/tenex,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,upGrad,,StartupHub,https://www.startuphub.ai/startups/upgrad,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,OpsMill,,StartupHub,https://www.startuphub.ai/startups/opsmill,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Bpifrance,,StartupHub,https://www.startuphub.ai/startups/bpifrance,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Preteckt,,StartupHub,https://www.startuphub.ai/startups/preteckt,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Coram AI,,StartupHub,https://www.startuphub.ai/startups/coram-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Fifth Dimension,,StartupHub,https://www.startuphub.ai/startups/fifth-dimension,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Medasense,,StartupHub,https://www.startuphub.ai/startups/medasense,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Octostar,,StartupHub,https://www.startuphub.ai/startups/octostar,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Theia Insights,,StartupHub,https://www.startuphub.ai/startups/theia-insights,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Ryft Data,,StartupHub,https://www.startuphub.ai/startups/ryft-data,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,8x8,,StartupHub,https://www.startuphub.ai/startups/8x8,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Durable,,StartupHub,https://www.startuphub.ai/startups/durable,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Boomy Corporation,,StartupHub,https://www.startuphub.ai/startups/boomy-corporation,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,AEYE Health,,StartupHub,https://www.startuphub.ai/startups/aeye-health,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Bonfy.ai,,StartupHub,https://www.startuphub.ai/startups/bonfy-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,MacPaw,,StartupHub,https://www.startuphub.ai/startups/macpaw,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Round,,StartupHub,https://www.startuphub.ai/startups/round,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Science Applications International,,StartupHub,https://www.startuphub.ai/startups/science-applications-international,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Donecle,,StartupHub,https://www.startuphub.ai/startups/donecle,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,CamGraPhic,,StartupHub,https://www.startuphub.ai/startups/camgraphic,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Tozaro,,StartupHub,https://www.startuphub.ai/startups/tozaro,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Zalos,,StartupHub,https://www.startuphub.ai/startups/zalos,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Transcripta Bio,,StartupHub,https://www.startuphub.ai/startups/transcripta-bio,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Megaport,,StartupHub,https://www.startuphub.ai/startups/megaport,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,WSO2,,StartupHub,https://www.startuphub.ai/startups/wso2,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Rilian,,StartupHub,https://www.startuphub.ai/startups/rilian,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Copperhelm,,StartupHub,https://www.startuphub.ai/startups/copperhelm,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Pepticom,,StartupHub,https://www.startuphub.ai/startups/pepticom,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Voiceline,,StartupHub,https://www.startuphub.ai/startups/voiceline,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Stellar Cyber,,StartupHub,https://www.startuphub.ai/startups/stellar-cyber,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Eunice,,StartupHub,https://www.startuphub.ai/startups/eunice,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Terra Industries,,StartupHub,https://www.startuphub.ai/startups/terra-industries,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SkySelect,,StartupHub,https://www.startuphub.ai/startups/skyselect,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,TheStage AI,,StartupHub,https://www.startuphub.ai/startups/thestage-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,L1ght,,StartupHub,https://www.startuphub.ai/startups/l1ght,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Lambda AI Cloud,,StartupHub,https://www.startuphub.ai/startups/lambda-ai-cloud,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Nature Robots,,StartupHub,https://www.startuphub.ai/startups/nature-robots,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Variance,,StartupHub,https://www.startuphub.ai/startups/variance,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SharonAI,,StartupHub,https://www.startuphub.ai/startups/sharonai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Dataloop AI,,StartupHub,https://www.startuphub.ai/startups/dataloop-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Helix Digital Infrastructure,,StartupHub,https://www.startuphub.ai/startups/helix-digital-infrastructure,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Syntiant,,StartupHub,https://www.startuphub.ai/startups/syntiant,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Octen,,StartupHub,https://www.startuphub.ai/startups/octen,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,KiloClaw,,StartupHub,https://www.startuphub.ai/startups/kiloclaw,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Sanolla,,StartupHub,https://www.startuphub.ai/startups/bat-call,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,InScope,,StartupHub,https://www.startuphub.ai/startups/inscope,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Handhold,,StartupHub,https://www.startuphub.ai/startups/handhold,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,C-Infinity,,StartupHub,https://www.startuphub.ai/startups/c-infinity,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Hygieia,,StartupHub,https://www.startuphub.ai/startups/hygieia,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,QuoIntelligence,,StartupHub,https://www.startuphub.ai/startups/quointelligence,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Kinro,,StartupHub,https://www.startuphub.ai/startups/kinro,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Living Models,,StartupHub,https://www.startuphub.ai/startups/living-models,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,H1,,StartupHub,https://www.startuphub.ai/startups/h1,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,wexler.ai,,StartupHub,https://www.startuphub.ai/startups/wexler-ai-2,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,AgentVI,,StartupHub,https://www.startuphub.ai/startups/agentvi,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,QyTw0,,StartupHub,https://www.startuphub.ai/startups/qytw0,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,StepSecurity,,StartupHub,https://www.startuphub.ai/startups/stepsecurity,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,BluWave-ai,,StartupHub,https://www.startuphub.ai/startups/bluwave-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Alpine Eagle,,StartupHub,https://www.startuphub.ai/startups/alpine-eagle,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,HOOTL,,StartupHub,https://www.startuphub.ai/startups/hootl,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Webidoo,,StartupHub,https://www.startuphub.ai/startups/webidoo,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Corvus Insurance,,StartupHub,https://www.startuphub.ai/startups/corvus-insurance,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Plato,,StartupHub,https://www.startuphub.ai/startups/plato,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Alta Ares,,StartupHub,https://www.startuphub.ai/startups/alta-ares,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Kana,,StartupHub,https://www.startuphub.ai/startups/kana,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Andromeda AI,,StartupHub,https://www.startuphub.ai/startups/andromeda-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Databand.ai,,StartupHub,https://www.startuphub.ai/startups/databand-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Niv-AI,,StartupHub,https://www.startuphub.ai/startups/niv-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Cortea,,StartupHub,https://www.startuphub.ai/startups/cortea,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Neurable,,StartupHub,https://www.startuphub.ai/startups/neurable,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Devotion,,StartupHub,https://www.startuphub.ai/startups/devotion,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Interloom,,StartupHub,https://www.startuphub.ai/startups/interloom,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,ZyG Edge,,StartupHub,https://www.startuphub.ai/startups/zyg-edge,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Dopl Technologies,,StartupHub,https://www.startuphub.ai/startups/dopl-technologies,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Autoscience Institute,,StartupHub,https://www.startuphub.ai/startups/autoscience-institute,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Neysa,,StartupHub,https://www.startuphub.ai/startups/neysa,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Trener Robotics,,StartupHub,https://www.startuphub.ai/startups/trener-robotics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Tiger Data,,StartupHub,https://www.startuphub.ai/startups/tiger-data,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Cnvrg.io,,StartupHub,https://www.startuphub.ai/startups/cnvrg-io,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Adani Group,,StartupHub,https://www.startuphub.ai/startups/adani-group,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,M Magical,,StartupHub,https://www.startuphub.ai/startups/m-magical,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Tensorlake,,StartupHub,https://www.startuphub.ai/startups/tensorlake,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Agemo AI,,StartupHub,https://www.startuphub.ai/startups/agemo-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Ocean.io,,StartupHub,https://www.startuphub.ai/startups/ocean-io,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,DiA Imaging Analysis,,StartupHub,https://www.startuphub.ai/startups/dia-imaging-analysis,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Biolojic Design,,StartupHub,https://www.startuphub.ai/startups/biolojic-design,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,NomadicML,,StartupHub,https://www.startuphub.ai/startups/nomadicml,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Barracuda Networks,,StartupHub,https://www.startuphub.ai/startups/barracuda-networks,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Tidio,,StartupHub,https://www.startuphub.ai/startups/tidio,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Ontinue,,StartupHub,https://www.startuphub.ai/startups/ontinue,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Xint Code,,StartupHub,https://www.startuphub.ai/startups/xint-code,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Sygic,,StartupHub,https://www.startuphub.ai/startups/sygic,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,HyperFRAME Research,,StartupHub,https://www.startuphub.ai/startups/hyperframe-research,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Theori,,StartupHub,https://www.startuphub.ai/startups/theori,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,OQC,,StartupHub,https://www.startuphub.ai/startups/oqc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,RobCo,,StartupHub,https://www.startuphub.ai/startups/robco-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Gigs,,StartupHub,https://www.startuphub.ai/startups/gigs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Flagler Health,,StartupHub,https://www.startuphub.ai/startups/flagler-health,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Meticulous,,StartupHub,https://www.startuphub.ai/startups/meticulous,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Bleckwen,,StartupHub,https://www.startuphub.ai/startups/bleckwen,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Doss,,StartupHub,https://www.startuphub.ai/startups/doss,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Neura,,StartupHub,https://www.startuphub.ai/startups/neura,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Twiggle,,StartupHub,https://www.startuphub.ai/startups/twiggle,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Tensordyne,,StartupHub,https://www.startuphub.ai/startups/tensordyne,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Sparkbeyond,,StartupHub,https://www.startuphub.ai/startups/sparkbeyond,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Copado,,StartupHub,https://www.startuphub.ai/startups/copado,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Labelbox,,StartupHub,https://www.startuphub.ai/startups/labelbox,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Vals AI,,StartupHub,https://www.startuphub.ai/startups/vals-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Atero AI,,StartupHub,https://www.startuphub.ai/startups/atero-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Form3,,StartupHub,https://www.startuphub.ai/startups/form3,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Qureight,,StartupHub,https://www.startuphub.ai/startups/qureight,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Hexadite,,StartupHub,https://www.startuphub.ai/startups/hexadite,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Twig Bio,,StartupHub,https://www.startuphub.ai/startups/twig-bio,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Iguazio,,StartupHub,https://www.startuphub.ai/startups/iguaz-io,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Skye,,StartupHub,https://www.startuphub.ai/startups/skye,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Artos,,StartupHub,https://www.startuphub.ai/startups/artos-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Montis VC,,StartupHub,https://www.startuphub.ai/startups/montis-vc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Kodesage,,StartupHub,https://www.startuphub.ai/startups/kodesage,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Waada The Movement,,StartupHub,https://www.startuphub.ai/startups/waada-the-movement,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,InfiniGrow,,StartupHub,https://www.startuphub.ai/startups/infinigrow,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Recursive,,StartupHub,https://www.startuphub.ai/startups/recursive,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Nuritas,,StartupHub,https://www.startuphub.ai/startups/nuritas,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,KOIOS,,StartupHub,https://www.startuphub.ai/startups/koios,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Config,,StartupHub,https://www.startuphub.ai/startups/config,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Ultralight,,StartupHub,https://www.startuphub.ai/startups/ultralight,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,HG Insights,,StartupHub,https://www.startuphub.ai/startups/hg-insights,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Haiqu,,StartupHub,https://www.startuphub.ai/startups/haiqu,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Levitate,,StartupHub,https://www.startuphub.ai/startups/levitate,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Ada Ventures,,StartupHub,https://www.startuphub.ai/startups/ada-ventures,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Superlinked,,StartupHub,https://www.startuphub.ai/startups/superlinked,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Kagi,,StartupHub,https://www.startuphub.ai/startups/kagi,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Galileo AI,,StartupHub,https://www.startuphub.ai/startups/galileo-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Mirage,,StartupHub,https://www.startuphub.ai/startups/mirage,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Fuse,,StartupHub,https://www.startuphub.ai/startups/fuse,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,The Biological Computing,,StartupHub,https://www.startuphub.ai/startups/the-biological-computing-co,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,CropX,,StartupHub,https://www.startuphub.ai/startups/cropx,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Kandou,,StartupHub,https://www.startuphub.ai/startups/kandou,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Manifold Security,,StartupHub,https://www.startuphub.ai/startups/manifold-security,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Round Treasury,,StartupHub,https://www.startuphub.ai/startups/round-treasury,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Foodforecast,,StartupHub,https://www.startuphub.ai/startups/foodforecast,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Ema Unlimited,,StartupHub,https://www.startuphub.ai/startups/ema-unlimited,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SysAid,,StartupHub,https://www.startuphub.ai/startups/sysaid,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Clair Labs,,StartupHub,https://www.startuphub.ai/startups/clair-labs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,HappyHorse-1.0,,StartupHub,https://www.startuphub.ai/startups/happyhorse-1-0-1776506443280,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Waypoint Bio,,StartupHub,https://www.startuphub.ai/startups/waypoint-bio,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,CogniTeam,,StartupHub,https://www.startuphub.ai/startups/cogniteam,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Quinas Technology,,StartupHub,https://www.startuphub.ai/startups/quinas-technology,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Gigaton,,StartupHub,https://www.startuphub.ai/startups/gigaton,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Nutrino,,StartupHub,https://www.startuphub.ai/startups/nutrino,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,AKASA,,StartupHub,https://www.startuphub.ai/startups/akasa,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Stacks Technologies,,StartupHub,https://www.startuphub.ai/startups/stacks-technologies-bv,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Balance Theory,,StartupHub,https://www.startuphub.ai/startups/balance-theory,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,RzauGzowp,,StartupHub,https://www.startuphub.ai/startups/rzaugzowp,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Utilidata,,StartupHub,https://www.startuphub.ai/startups/utilidata,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Silicon Data,,StartupHub,https://www.startuphub.ai/startups/silicon-data,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Endra AI,,StartupHub,https://www.startuphub.ai/startups/endra-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Black Kite,,StartupHub,https://www.startuphub.ai/startups/black-kite,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Kai Cyber,,StartupHub,https://www.startuphub.ai/startups/kai-cyber,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Natter,,StartupHub,https://www.startuphub.ai/startups/natter,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Nabla,,StartupHub,https://www.startuphub.ai/startups/nabla,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Envision Energy,,StartupHub,https://www.startuphub.ai/startups/envision-energy,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Gizmo,,StartupHub,https://www.startuphub.ai/startups/gizmo,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Corlytics,,StartupHub,https://www.startuphub.ai/startups/corlytics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Aranya,,StartupHub,https://www.startuphub.ai/startups/aranya,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,InsightFinder,,StartupHub,https://www.startuphub.ai/startups/insightfinder,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Self Inspection,,StartupHub,https://www.startuphub.ai/startups/self-inspection,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,General Compute,,StartupHub,https://www.startuphub.ai/startups/general-compute,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,645 Ventures,,StartupHub,https://www.startuphub.ai/startups/645-ventures,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Orthogonal,,StartupHub,https://www.startuphub.ai/startups/orthogonal,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Eigen AI,,StartupHub,https://www.startuphub.ai/startups/eigen-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,ITransition,,StartupHub,https://www.startuphub.ai/startups/itransition,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Stathera,,StartupHub,https://www.startuphub.ai/startups/stathera,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Talentium AB,,StartupHub,https://www.startuphub.ai/startups/talentium-ab,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Yobi,,StartupHub,https://www.startuphub.ai/startups/yobi,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Trusteer,,StartupHub,https://www.startuphub.ai/startups/trusteer,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,OurMind,,StartupHub,https://www.startuphub.ai/startups/ourmind,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,LM Arena,,StartupHub,https://www.startuphub.ai/startups/lm-arena,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Escape Technologies,,StartupHub,https://www.startuphub.ai/startups/escape-technologies,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Pollen Robotics,,StartupHub,https://www.startuphub.ai/startups/pollen-robotics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Uncovr,,StartupHub,https://www.startuphub.ai/startups/uncovr,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Science,,StartupHub,https://www.startuphub.ai/startups/science,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Runhouse,,StartupHub,https://www.startuphub.ai/startups/runhouse,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Tsenta,,StartupHub,https://www.startuphub.ai/startups/tsenta,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Veea,,StartupHub,https://www.startuphub.ai/startups/veea-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Alloy Therapeutics,,StartupHub,https://www.startuphub.ai/startups/alloy-therapeutics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Astropad,,StartupHub,https://www.startuphub.ai/startups/astropad,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Scape,,StartupHub,https://www.startuphub.ai/startups/scape,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Fourier Intelligence,,StartupHub,https://www.startuphub.ai/startups/fourier-intelligence,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,WeSort.AI,,StartupHub,https://www.startuphub.ai/startups/wesortai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Plume,,StartupHub,https://www.startuphub.ai/startups/plume,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,MedHub-AI,,StartupHub,https://www.startuphub.ai/startups/medhub-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,NWN,,StartupHub,https://www.startuphub.ai/startups/nwn,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Profitect,,StartupHub,https://www.startuphub.ai/startups/profitect,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Cellply,,StartupHub,https://www.startuphub.ai/startups/cellply,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Zimperium,,StartupHub,https://www.startuphub.ai/startups/zimperium,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Geniez AI,,StartupHub,https://www.startuphub.ai/startups/geniez-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Poetiq,,StartupHub,https://www.startuphub.ai/startups/poetiq-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Treehub,,StartupHub,https://www.startuphub.ai/startups/treehub,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Doublepoint,,StartupHub,https://www.startuphub.ai/startups/doublepoint,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Eternal.ag,,StartupHub,https://www.startuphub.ai/startups/eternalag,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,DPEEX,,StartupHub,https://www.startuphub.ai/startups/dpeex,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Latent Logic,,StartupHub,https://www.startuphub.ai/startups/latent-logic,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Supersmart,,StartupHub,https://www.startuphub.ai/startups/supersmart,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Adronite,,StartupHub,https://www.startuphub.ai/startups/adronite-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Intropy,,StartupHub,https://www.startuphub.ai/startups/intropy,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SOUS,,StartupHub,https://www.startuphub.ai/startups/sous,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Fibionic,,StartupHub,https://www.startuphub.ai/startups/fibionic,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Clarasight,,StartupHub,https://www.startuphub.ai/startups/clarasight,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Panther Labs,,StartupHub,https://www.startuphub.ai/startups/panther-labs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Bespoke Labs,,StartupHub,https://www.startuphub.ai/startups/bespoke-labs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,dehaze,,StartupHub,https://www.startuphub.ai/startups/dehaze,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Validio,,StartupHub,https://www.startuphub.ai/startups/validio,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,GitGuardian SAS,,StartupHub,https://www.startuphub.ai/startups/gitguardian-sas,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,RoboForce,,StartupHub,https://www.startuphub.ai/startups/roboforce,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Aurascape,,StartupHub,https://www.startuphub.ai/startups/aurascape,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,MinerEye,,StartupHub,https://www.startuphub.ai/startups/minereye,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Vogent,,StartupHub,https://www.startuphub.ai/startups/vogent,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Equal AI,,StartupHub,https://www.startuphub.ai/startups/equal-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,D-Wave,,StartupHub,https://www.startuphub.ai/startups/d-wave,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Creao AI,,StartupHub,https://www.startuphub.ai/startups/creao-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,kausable,,StartupHub,https://www.startuphub.ai/startups/kausable,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Dessn,,StartupHub,https://www.startuphub.ai/startups/dessn,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Bridgesoul,,StartupHub,https://www.startuphub.ai/startups/bridgesoul,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,POLARISqb,,StartupHub,https://www.startuphub.ai/startups/polarisqb,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Rebellions,,StartupHub,https://www.startuphub.ai/startups/rebellions,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Presto Ventures II,,StartupHub,https://www.startuphub.ai/startups/presto-ventures-ii,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Tewke,,StartupHub,https://www.startuphub.ai/startups/tewke,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Lamini,,StartupHub,https://www.startuphub.ai/startups/lamini,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Orderful,,StartupHub,https://www.startuphub.ai/startups/orderful,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Smart Robotics,,StartupHub,https://www.startuphub.ai/startups/smart-robotics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Corvera,,StartupHub,https://www.startuphub.ai/startups/corvera,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,RODRADAR,,StartupHub,https://www.startuphub.ai/startups/rodradar,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Arcee AI,,StartupHub,https://www.startuphub.ai/startups/arcee-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,VerbaFlo,,StartupHub,https://www.startuphub.ai/startups/verbaflo,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Virtana,,StartupHub,https://www.startuphub.ai/startups/virtana,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Secureframe,,StartupHub,https://www.startuphub.ai/startups/secureframe,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Mirai Robotics,,StartupHub,https://www.startuphub.ai/startups/mirai-robotics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Azoma,,StartupHub,https://www.startuphub.ai/startups/azoma,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,KeyCare,,StartupHub,https://www.startuphub.ai/startups/keycare,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,City Detect,,StartupHub,https://www.startuphub.ai/startups/city-detect,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,nFuse,,StartupHub,https://www.startuphub.ai/startups/nfuse,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,ART Medical,,StartupHub,https://www.startuphub.ai/startups/art-medical,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Vidoso,,StartupHub,https://www.startuphub.ai/startups/vidoso,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SolveAI,,StartupHub,https://www.startuphub.ai/startups/solveai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Mirai,,StartupHub,https://www.startuphub.ai/startups/mirai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Corridor,,StartupHub,https://www.startuphub.ai/startups/corridor,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Piris Labs,,StartupHub,https://www.startuphub.ai/startups/piris-labs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,AXILION,,StartupHub,https://www.startuphub.ai/startups/axilion,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Stilta,,StartupHub,https://www.startuphub.ai/startups/stilta,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Shaped,,StartupHub,https://www.startuphub.ai/startups/shaped,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Axera Semiconductor,,StartupHub,https://www.startuphub.ai/startups/axera-semiconductor-co,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,AGI Tools,,StartupHub,https://www.startuphub.ai/startups/agi-tools,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Airspeed,,StartupHub,https://www.startuphub.ai/startups/airspeed,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Moonvalley,,StartupHub,https://www.startuphub.ai/startups/moonvalley,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Ent Security,,StartupHub,https://www.startuphub.ai/startups/ent-security,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Objection,,StartupHub,https://www.startuphub.ai/startups/objection,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Kaon AI,,StartupHub,https://www.startuphub.ai/startups/kaon-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Agave,,StartupHub,https://www.startuphub.ai/startups/agave,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Visual Layer,,StartupHub,https://www.startuphub.ai/startups/visual-layer,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,White Circle,,StartupHub,https://www.startuphub.ai/startups/white-circle,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Manifest OS,,StartupHub,https://www.startuphub.ai/startups/manifest-os,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Air Street Capital,,StartupHub,https://www.startuphub.ai/startups/air-street-capital,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Axiomatic AI,,StartupHub,https://www.startuphub.ai/startups/axiomatic-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,June AI,,StartupHub,https://www.startuphub.ai/startups/june,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Quill Meetings,,StartupHub,https://www.startuphub.ai/startups/quill-meetings,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Niulinx,,StartupHub,https://www.startuphub.ai/startups/niulinx,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Beelzebub,,StartupHub,https://www.startuphub.ai/startups/beelzebub,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Ease Health,,StartupHub,https://www.startuphub.ai/startups/ease-health,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Whering,,StartupHub,https://www.startuphub.ai/startups/whering,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,ZeroPath,,StartupHub,https://www.startuphub.ai/startups/zeropath,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Selector Software,,StartupHub,https://www.startuphub.ai/startups/selector-software-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Realm Labs,,StartupHub,https://www.startuphub.ai/startups/realm-labs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,GMI Cloud,,StartupHub,https://www.startuphub.ai/startups/gmi-cloud,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Fluidstack,,StartupHub,https://www.startuphub.ai/startups/fluidstack-ltd,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Viisights,,StartupHub,https://www.startuphub.ai/startups/viisights,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Locai Labs,,StartupHub,https://www.startuphub.ai/startups/locai-labs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Surance.io,,StartupHub,https://www.startuphub.ai/startups/surance-io,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Nuance Labs,,StartupHub,https://www.startuphub.ai/startups/nuance-labs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,QuEra Computing,,StartupHub,https://www.startuphub.ai/startups/quera-computing,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Marloo,,StartupHub,https://www.startuphub.ai/startups/marloo,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,AAI,,StartupHub,https://www.startuphub.ai/startups/aai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Mamba Growth Management Company LLC,,StartupHub,https://www.startuphub.ai/startups/mamba-growth-management-company-llc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Capsa AI,,StartupHub,https://www.startuphub.ai/startups/capsa-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,ISAAC,,StartupHub,https://www.startuphub.ai/startups/isaac,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Leading the Future,,StartupHub,https://www.startuphub.ai/startups/leading-the-future,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,PDKINEMATICS,,StartupHub,https://www.startuphub.ai/startups/pdkinematics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Antler,,StartupHub,https://www.startuphub.ai/startups/antler,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,DesignVerse,,StartupHub,https://www.startuphub.ai/startups/designverse,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Counterpart,,StartupHub,https://www.startuphub.ai/startups/counterpart,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,One AI,,StartupHub,https://www.startuphub.ai/startups/one-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Archestra.AI,,StartupHub,https://www.startuphub.ai/startups/archestraai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Finto,,StartupHub,https://www.startuphub.ai/startups/finto,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Rylo,,StartupHub,https://www.startuphub.ai/startups/rylo,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Frenel Imaging,,StartupHub,https://www.startuphub.ai/startups/accutures,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Remy AI,,StartupHub,https://www.startuphub.ai/startups/remy-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Datavault AI,,StartupHub,https://www.startuphub.ai/startups/datavault-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Nace.AI,,StartupHub,https://www.startuphub.ai/startups/naceai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Cloneable,,StartupHub,https://www.startuphub.ai/startups/cloneable,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Obin AI,,StartupHub,https://www.startuphub.ai/startups/obin-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Aston Power,,StartupHub,https://www.startuphub.ai/startups/aston-power,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Hathora,,StartupHub,https://www.startuphub.ai/startups/hathora,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Thira,,StartupHub,https://www.startuphub.ai/startups/thira,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SurrealDB,,StartupHub,https://www.startuphub.ai/startups/surrealdb,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Trata,,StartupHub,https://www.startuphub.ai/startups/trata,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Rambus,,StartupHub,https://www.startuphub.ai/startups/rambus,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Moritz,,StartupHub,https://www.startuphub.ai/startups/moritz,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,DeepKeep,,StartupHub,https://www.startuphub.ai/startups/deepkeep,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SquareMind,,StartupHub,https://www.startuphub.ai/startups/squaremind,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Stanhope AI,,StartupHub,https://www.startuphub.ai/startups/stanhope-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Listen Labs,,StartupHub,https://www.startuphub.ai/startups/listen-labs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Cantina,,StartupHub,https://www.startuphub.ai/startups/cantina,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Aiforia Technologies Plc,,StartupHub,https://www.startuphub.ai/startups/aiforia,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Lucida AI,,StartupHub,https://www.startuphub.ai/startups/lucida-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,14.ai,,StartupHub,https://www.startuphub.ai/startups/14ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Humara,,StartupHub,https://www.startuphub.ai/startups/humara,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Homebrew,,StartupHub,https://www.startuphub.ai/startups/homebrew,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Entire,,StartupHub,https://www.startuphub.ai/startups/entire,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,VentureCrowd,,StartupHub,https://www.startuphub.ai/startups/venturecrowd,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Fountain,,StartupHub,https://www.startuphub.ai/startups/fountain,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Frontier AI Labs,,StartupHub,https://www.startuphub.ai/startups/frontier-ai-labs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Comand AI,,StartupHub,https://www.startuphub.ai/startups/comand-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Seon,,StartupHub,https://www.startuphub.ai/startups/seon,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,NeuralTrust,,StartupHub,https://www.startuphub.ai/startups/neuraltrust,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,RAAPID,,StartupHub,https://www.startuphub.ai/startups/raapid,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Rapidata,,StartupHub,https://www.startuphub.ai/startups/rapidata,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SaySo,,StartupHub,https://www.startuphub.ai/startups/sayso,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Outcraft AI,,StartupHub,https://www.startuphub.ai/startups/outcraft-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,profitize,,StartupHub,https://www.startuphub.ai/startups/profitize,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,DeepSeek,,StartupHub,https://www.startuphub.ai/startups/deepseek,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Neurosoft Bioelectronics,,StartupHub,https://www.startuphub.ai/startups/neurosoft-bioelectronics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Cybear,,StartupHub,https://www.startuphub.ai/startups/cybear,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,World Foundation,,StartupHub,https://www.startuphub.ai/startups/world-foundation,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,PhoenixAI,,StartupHub,https://www.startuphub.ai/startups/phoenixai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,INXM,,StartupHub,https://www.startuphub.ai/startups/inxm,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Arcade,,StartupHub,https://www.startuphub.ai/startups/arcade,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Darwinium,,StartupHub,https://www.startuphub.ai/startups/darwinium,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,xFind.ai,,StartupHub,https://www.startuphub.ai/startups/xfind-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,BioCorteX,,StartupHub,https://www.startuphub.ai/startups/biocortex,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,MOSS,,StartupHub,https://www.startuphub.ai/startups/moss,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Aina,,StartupHub,https://www.startuphub.ai/startups/aina,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Oxford Medical Simulation,,StartupHub,https://www.startuphub.ai/startups/oxford-medical-simulation,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Sightx.ai,,StartupHub,https://www.startuphub.ai/startups/sightx-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,BusRight,,StartupHub,https://www.startuphub.ai/startups/busright,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Ternary Therapeutics,,StartupHub,https://www.startuphub.ai/startups/ternary-therapeutics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SOMAREALITY,,StartupHub,https://www.startuphub.ai/startups/somareality,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Output Biosciences,,StartupHub,https://www.startuphub.ai/startups/output-biosciences,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Lemrock,,StartupHub,https://www.startuphub.ai/startups/lemrock,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Iluvatar CoreX Semiconductor,,StartupHub,https://www.startuphub.ai/startups/iluvatar-corex-semiconductor,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,ApartmentIQ,,StartupHub,https://www.startuphub.ai/startups/apartmentiq,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Oplane,,StartupHub,https://www.startuphub.ai/startups/oplane,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,PENEMUE,,StartupHub,https://www.startuphub.ai/startups/penemue,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Abby Care,,StartupHub,https://www.startuphub.ai/startups/abby-care,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Shofo,,StartupHub,https://www.startuphub.ai/startups/shofo,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,IrisGo,,StartupHub,https://www.startuphub.ai/startups/irisgo,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Tower,,StartupHub,https://www.startuphub.ai/startups/tower,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Comet AI,,StartupHub,https://www.startuphub.ai/startups/comet-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Galtea,,StartupHub,https://www.startuphub.ai/startups/galtea,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Resurrect Bio,,StartupHub,https://www.startuphub.ai/startups/resurrect-bio,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Vibe,,StartupHub,https://www.startuphub.ai/startups/vibe,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Invisix,,StartupHub,https://www.startuphub.ai/startups/invisix,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,VisioLab,,StartupHub,https://www.startuphub.ai/startups/visiolab,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Visibl Semiconductors,,StartupHub,https://www.startuphub.ai/startups/visibl-semiconductors,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Empromptu AI,,StartupHub,https://www.startuphub.ai/startups/empromptu-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Simtheory,,StartupHub,https://www.startuphub.ai/startups/simtheory,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Ibex Investors,,StartupHub,https://www.startuphub.ai/startups/ibex-investors,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,SkyPilot,,StartupHub,https://www.startuphub.ai/startups/skypilot,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Almanac Health,,StartupHub,https://www.startuphub.ai/startups/almanac-health,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Ellis,,StartupHub,https://www.startuphub.ai/startups/ellis-ai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,BeyondMath,,StartupHub,https://www.startuphub.ai/startups/beyondmath,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Folio Iq,,StartupHub,https://www.startuphub.ai/startups/folio-iq,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,mbiomics,,StartupHub,https://www.startuphub.ai/startups/mbiomics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Be Applied,,StartupHub,https://www.startuphub.ai/startups/be-applied,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,CodeWords,,StartupHub,https://www.startuphub.ai/startups/codewords,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Featherless.ai,,StartupHub,https://www.startuphub.ai/startups/featherlessai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Generare Bioscience,,StartupHub,https://www.startuphub.ai/startups/generare-bioscience,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Lucid Bots,,StartupHub,https://www.startuphub.ai/startups/lucid-bots,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Rtfmma Keuhs,,StartupHub,https://www.startuphub.ai/startups/rtfmma-keuhs,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Rapid7,,StartupHub,https://www.startuphub.ai/startups/rapid7-inc,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Mobility Insight,,StartupHub,https://www.startuphub.ai/startups/mobility-insight,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Etched.ai,,StartupHub,https://www.startuphub.ai/startups/etchedai,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Evercam,,StartupHub,https://www.startuphub.ai/startups/evercam,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Cambridge Aerospace,,StartupHub,https://www.startuphub.ai/startups/cambridge-aerospace,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Bubble Robotics,,StartupHub,https://www.startuphub.ai/startups/bubble-robotics,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Steward,,StartupHub,https://www.startuphub.ai/startups/steward,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Cargofy,,StartupHub,https://www.startuphub.ai/startups/cargofy,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Zoltan,,StartupHub,https://www.startuphub.ai/startups/zoltan,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Adzuna,,StartupHub,https://www.startuphub.ai/startups/adzuna,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Crowdsense,,StartupHub,https://www.startuphub.ai/startups/crowdsense,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Wiolon,,StartupHub,https://www.startuphub.ai/startups/wiolon,2026-08-14T16:03:40.453775+00:00
+1.0,STARTUP,Reson8,,StartupHub,https://www.startuphub.ai/startups/reson8,2026-08-14T16:03:40.453775+00:00
